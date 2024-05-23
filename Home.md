@@ -1,1 +1,1 @@
-![Հարսանյաց հրավեր](C:\Users\Lenovo\Desktop\invitation.png)Welcome to the AndranikGayane.github.io wiki!
+![Հարսանյաց հրավեր](https://drive.google.com/file/d/12_TGoxr9DCSkPeCHc0KFekOBWdI5gqHS/view?usp=drive_link)![Հարսանյաց հրավեր](C:\Users\Lenovo\Desktop\invitation.png)Welcome to the AndranikGayane.github.io wiki!
